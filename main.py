@@ -2,6 +2,7 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
+from typing import Literal
 from datetime import datetime
 from pathlib import Path
 
@@ -11,7 +12,7 @@ BASE_DIR = Path(__file__).resolve().parent
 eventos = []
 
 class EventoTeste(BaseModel):
-    tipo: str
+    tipo: Literal["checkout_demo", "tentativa_suspeita"]
 
 @app.get("/")
 def inicio():
@@ -19,21 +20,27 @@ def inicio():
 
 @app.post("/api/evento")
 def registrar_evento(dados: EventoTeste):
-    if dados.tipo != "checkout_demo":
-        raise HTTPException(status_code=400, detail="Evento não permitido")
+
+    suspeito = dados.tipo == "tentativa_suspeita"
 
     evento = {
         "id": len(eventos) + 1,
-        "tipo": "Teste de checkout demonstrativo",
-        "horario": datetime.now().strftime("%d/%m/%Y %H:%M:%S"),
-        "status": "Recebido com sucesso"
+        "tipo": (
+            "Simulação de tentativa suspeita"
+            if suspeito else
+            "Teste normal de checkout"
+        ),
+        "horario": datetime.now().strftime(
+            "%d/%m/%Y %H:%M:%S"
+        ),
+        "status": "BLOQUEADO" if suspeito else "PERMITIDO",
+        "alerta": suspeito
     }
 
     eventos.insert(0, evento)
 
     return {
         "sucesso": True,
-        "mensagem": "Evento registrado",
         "evento": evento
     }
 
@@ -49,6 +56,6 @@ def status():
     return {
         "servidor": "online",
         "projeto": "DZ Security Lab",
-        "armazenamento": "memoria temporaria",
+        "deteccao": "ativa",
         "captura_de_cartoes": False
     }
