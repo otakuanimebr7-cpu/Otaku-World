@@ -10,164 +10,52 @@
 *{box-sizing:border-box}
 
 body{
- margin:0;
- background:#eef1f7;
- font-family:Arial,sans-serif;
- color:#202638;
- padding:20px;
+ margin:0;background:#eef1f7;
+ font-family:Arial,sans-serif;color:#202638;padding:20px
 }
-
-.top{
- max-width:460px;
- margin:15px auto;
- text-align:center;
-}
-
-.brand{
- font-size:25px;
- font-weight:900;
- color:#5734d5;
-}
-
+.top{max-width:460px;margin:15px auto;text-align:center}
+.brand{font-size:25px;font-weight:900;color:#5734d5}
 .warning{
- background:#fff0c7;
- color:#805500;
- padding:12px;
- border-radius:9px;
- font-size:12px;
- font-weight:bold;
- margin-top:15px;
+ background:#fff0c7;color:#805500;padding:12px;
+ border-radius:9px;font-size:12px;font-weight:bold;margin-top:15px
 }
-
-.card{
- max-width:460px;
- margin:20px auto;
- background:white;
- padding:24px;
- border-radius:17px;
- box-shadow:0 8px 35px #18204418;
+.card,.monitor{
+ max-width:460px;margin:20px auto;background:white;
+ padding:24px;border-radius:17px;
+ box-shadow:0 8px 35px #18204418
 }
-
 h2{font-size:21px}
-
-.price{
- font-size:27px;
- font-weight:bold;
- margin:15px 0;
-}
-
-.logos{
- display:flex;
- align-items:center;
- gap:18px;
- margin:20px 0;
-}
-
-.visa{
- font-size:27px;
- font-weight:900;
- font-style:italic;
- color:#17449b;
-}
-
-.master{
- display:flex;
- align-items:center;
-}
-
-.circle{
- width:30px;
- height:30px;
- border-radius:50%;
-}
-
+.price{font-size:27px;font-weight:bold;margin:15px 0}
+.logos{display:flex;align-items:center;gap:18px;margin:20px 0}
+.visa{font-size:27px;font-weight:900;font-style:italic;color:#17449b}
+.master{display:flex;align-items:center}
+.circle{width:30px;height:30px;border-radius:50%}
 .red{background:#eb001b}
-.yellow{
- background:#f79e1b;
- margin-left:-12px;
- opacity:.95;
-}
-
-.master span{
- font-size:12px;
- margin-left:6px;
- font-weight:bold;
-}
-
-label{
- display:block;
- font-size:13px;
- font-weight:bold;
- margin-top:17px;
-}
-
+.yellow{background:#f79e1b;margin-left:-12px;opacity:.95}
+.master span{font-size:12px;margin-left:6px;font-weight:bold}
+label{display:block;font-size:13px;font-weight:bold;margin-top:17px}
 input{
- width:100%;
- padding:15px;
- border:1px solid #d8dce5;
- border-radius:9px;
- margin-top:8px;
- font-size:15px;
- background:#f7f8fb;
+ width:100%;padding:15px;border:1px solid #d8dce5;
+ border-radius:9px;margin-top:8px;font-size:15px;background:#f7f8fb
 }
-
-input:disabled{
- color:#777;
-}
-
-.row{
- display:grid;
- grid-template-columns:1fr 1fr;
- gap:12px;
-}
-
+input:disabled{color:#777}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 button{
- width:100%;
- border:0;
- padding:16px;
- margin-top:22px;
- border-radius:10px;
- background:#5734d5;
- color:white;
- font-size:16px;
- font-weight:bold;
+ width:100%;border:0;padding:15px;margin-top:13px;
+ border-radius:10px;background:#5734d5;color:white;
+ font-size:15px;font-weight:bold
 }
-
-button:disabled{
- opacity:.6;
-}
-
-.footer{
- text-align:center;
- font-size:12px;
- color:#7c8495;
- margin-top:20px;
- line-height:1.6;
-}
-
-.monitor{
- max-width:460px;
- margin:20px auto;
- background:white;
- padding:20px;
- border-radius:17px;
- box-shadow:0 8px 35px #18204418;
-}
-
-.status{
- font-weight:bold;
- color:#a15c00;
-}
-
+button:disabled{opacity:.6}
+.danger{background:#b42332}
+.footer{text-align:center;font-size:12px;color:#7c8495;margin-top:20px;line-height:1.6}
+.status{font-weight:bold;color:#a15c00}
 .event{
- border:1px solid #e0e4ed;
- border-radius:9px;
- padding:12px;
- margin-top:10px;
- font-size:13px;
+ border:1px solid #e0e4ed;border-radius:9px;
+ padding:13px;margin-top:10px;font-size:13px
 }
-
 .event strong{color:#5734d5}
+.blocked{color:#c02636;font-weight:bold}
+.allowed{color:#16834a;font-weight:bold}
 .muted{color:#7c8495;font-size:12px}
 </style>
 </head>
@@ -177,17 +65,14 @@ button:disabled{
 <div class="top">
  <div class="brand">DZ CHECKOUT LAB</div>
  <div class="warning">
-  ⚠️ SIMULAÇÃO EDUCATIVA — NÃO É UM PAGAMENTO REAL
+ ⚠️ LABORATÓRIO EDUCATIVO — SEM PAGAMENTOS REAIS
  </div>
 </div>
 
 <div class="card">
-
  <h2>Finalização de pedido</h2>
  <p>Produto demonstrativo</p>
-
  <div class="price">R$ 149,90</div>
-
  <hr>
 
  <h3>Pagamento com cartão</h3>
@@ -201,11 +86,11 @@ button:disabled{
   </div>
  </div>
 
- <label>Número do cartão</label>
+ <label>Número demonstrativo</label>
  <input disabled placeholder="0000 0000 0000 0000">
 
- <label>Nome do titular</label>
- <input disabled placeholder="NOME DEMONSTRATIVO">
+ <label>Nome demonstrativo</label>
+ <input disabled placeholder="NOME DE EXEMPLO">
 
  <div class="row">
   <div>
@@ -218,30 +103,31 @@ button:disabled{
   </div>
  </div>
 
- <button id="teste" onclick="enviarTeste()">
-  Executar teste de comunicação
+ <button id="normal" onclick="enviar('checkout_demo')">
+ Executar teste normal
+ </button>
+
+ <button id="suspeito" class="danger"
+ onclick="enviar('tentativa_suspeita')">
+ Simular tentativa suspeita
  </button>
 
  <div class="footer">
-  🔒 Laboratório educativo de segurança<br>
-  Nenhum dado financeiro é recebido ou enviado.
+  🔒 Ambiente educativo de segurança<br>
+  Nenhum dado financeiro é coletado ou transmitido.
  </div>
 </div>
 
 <div class="monitor">
- <h2>Painel de monitoramento</h2>
+ <h2>Painel de segurança</h2>
 
- <p>Servidor:
- <span id="status" class="status">Verificando...</span>
- </p>
+ <p>Servidor: <span id="status" class="status">Verificando...</span></p>
+ <p>Detecção: <span id="deteccao" class="status">Verificando...</span></p>
 
- <p class="muted">
- Eventos recebidos pelo servidor de testes:
- </p>
+ <hr>
 
- <div id="eventos">
- Aguardando eventos...
- </div>
+ <h3>Histórico de eventos</h3>
+ <div id="eventos">Aguardando eventos...</div>
 
  <p class="muted" id="total">Total: 0 eventos</p>
 </div>
@@ -249,83 +135,90 @@ button:disabled{
 <script>
 async function verificarServidor(){
  try{
-  const resposta=await fetch("/api/status");
-  if(!resposta.ok) throw new Error();
+  const r=await fetch("/api/status");
+  if(!r.ok)throw Error();
 
-  const dados=await resposta.json();
-  document.getElementById("status").textContent=
-    dados.servidor==="online"?"ONLINE":"INDISPONÍVEL";
+  const d=await r.json();
+
+  document.getElementById("status").textContent="ONLINE";
+  document.getElementById("deteccao").textContent=
+    d.deteccao==="ativa"?"ATIVA":"INATIVA";
  }catch(e){
   document.getElementById("status").textContent="OFFLINE";
+  document.getElementById("deteccao").textContent="INDISPONÍVEL";
  }
 }
 
-async function enviarTeste(){
- const botao=document.getElementById("teste");
+async function enviar(tipo){
+ const normal=document.getElementById("normal");
+ const suspeito=document.getElementById("suspeito");
 
- botao.disabled=true;
- botao.textContent="Enviando teste...";
+ normal.disabled=true;
+ suspeito.disabled=true;
 
  try{
-  const resposta=await fetch("/api/evento",{
+  const r=await fetch("/api/evento",{
    method:"POST",
    headers:{"Content-Type":"application/json"},
-   body:JSON.stringify({tipo:"checkout_demo"})
+   body:JSON.stringify({tipo})
   });
 
-  if(!resposta.ok) throw new Error();
+  if(!r.ok)throw Error();
 
-  const resultado=await resposta.json();
+  const d=await r.json();
 
-  alert(resultado.mensagem);
+  alert(d.evento.status==="BLOQUEADO"
+    ? "ALERTA: tentativa suspeita bloqueada na simulação!"
+    : "Teste normal registrado com sucesso!");
+
   await carregarEventos();
 
  }catch(e){
-  alert("Não foi possível conectar ao servidor.");
+  alert("Erro ao comunicar com o servidor.");
  }finally{
-  botao.disabled=false;
-  botao.textContent="Executar teste de comunicação";
+  normal.disabled=false;
+  suspeito.disabled=false;
  }
 }
 
 async function carregarEventos(){
  try{
-  const resposta=await fetch("/api/eventos");
-  if(!resposta.ok) throw new Error();
+  const r=await fetch("/api/eventos");
+  if(!r.ok)throw Error();
 
-  const dados=await resposta.json();
+  const d=await r.json();
   const area=document.getElementById("eventos");
 
   document.getElementById("total").textContent=
-    "Total: "+dados.total+" eventos";
+    "Total: "+d.total+" eventos";
 
   area.innerHTML="";
 
-  if(dados.eventos.length===0){
-   area.textContent="Nenhum evento recebido ainda.";
+  if(!d.eventos.length){
+   area.textContent="Nenhum evento registrado.";
    return;
   }
 
-  dados.eventos.forEach(evento=>{
+  d.eventos.forEach(e=>{
    const item=document.createElement("div");
    item.className="event";
 
    const titulo=document.createElement("strong");
-   titulo.textContent="✓ "+evento.tipo;
+   titulo.textContent=e.tipo;
 
-   const horario=document.createElement("p");
-   horario.textContent="Horário: "+evento.horario;
+   const estado=document.createElement("p");
+   estado.textContent="Status: "+e.status;
+   estado.className=e.alerta?"blocked":"allowed";
 
-   const status=document.createElement("p");
-   status.textContent="Status: "+evento.status;
+   const hora=document.createElement("p");
+   hora.textContent="Horário: "+e.horario;
 
-   item.append(titulo,horario,status);
+   item.append(titulo,estado,hora);
    area.appendChild(item);
   });
-
  }catch(e){
   document.getElementById("eventos").textContent=
-   "Não foi possível consultar os eventos.";
+   "Não foi possível consultar o histórico.";
  }
 }
 
